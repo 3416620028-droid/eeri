@@ -1,0 +1,35 @@
+{
+  "case_id": "synthetic-interface-example",
+  "materials": [
+    {
+      "kind": "pdf",
+      "path": "/path/to/paper.pdf",
+      "note": "Hypothetical input path for interface demonstration only"
+    }
+  ],
+  "output_contract": {
+    "type": "object",
+    "properties": {
+      "answer": {
+        "type": "object",
+        "properties": {
+          "value": { "type": "string" },
+          "source_ids": { "type": "array" }
+        }
+      },
+      "case_id": { "type": "string" },
+      "status": { "type": "string" },
+      "sources": { "type": "array" },
+      "uncertainty": { "type": "array" },
+      "change_records": { "type": "array" }
+    },
+    "required": [
+      "answer",
+      "case_id",
+      "status",
+      "sources",
+      "uncertainty",
+      "change_records"
+    ]
+  }
+}
